@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Balde de aceite de 5 litros">
+  <defs>
+    <linearGradient id="b3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071f36"/>
+      <stop offset=".45" stop-color="#17609a"/>
+      <stop offset="1" stop-color="#0a2e4d"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe98f"/>
+      <stop offset=".5" stop-color="#f2c521"/>
+      <stop offset="1" stop-color="#d99b00"/>
+    </linearGradient>
+    <linearGradient id="l3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f2fa"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="352" rx="124" ry="18" fill="#061321" opacity=".28"/>
+  <path d="M129 150c-6-52 22-88 71-88s77 36 71 88" fill="none" stroke="#9fb3c4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M122 132h156l14 178q1 20-19 20H127q-20 0-19-20Z" fill="url(#b3)"/>
+  <ellipse cx="200" cy="132" rx="78" ry="17" fill="#0b3454"/>
+  <ellipse cx="200" cy="128" rx="78" ry="17" fill="#17609a"/>
+  <ellipse cx="200" cy="128" rx="64" ry="12" fill="#071f36" opacity=".6"/>
+  <rect x="142" y="196" width="116" height="104" rx="12" fill="url(#l3)"/>
+  <rect x="142" y="196" width="116" height="10" rx="5" fill="url(#g3)"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#0d3f6e">5L</text>
+  <text x="200" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5a6b78">BALDE</text>
+  <rect x="178" y="279" width="44" height="4" rx="2" fill="url(#g3)"/>
+  <path d="M148 160v154" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".10"/>
+  <path d="M255 160v154" stroke="#000" stroke-width="6" stroke-linecap="round" opacity=".18"/>
+  <circle cx="200" cy="320" r="9" fill="#0a2e4d"/>
+  <path d="M200 314c4 5 6 7 6 10a6 6 0 1 1-12 0c0-3 2-5 6-10Z" fill="#f2c521"/>
+</svg>

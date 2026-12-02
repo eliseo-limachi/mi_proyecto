@@ -1,0 +1,22 @@
+# Archivos temporales y del sistema
+Thumbs.db
+desktop.ini
+*.log
+
+# Entorno local (credenciales)
+.env
+.env.*
+!.env.example
+*.local
+
+# Editores
+.vscode/
+.idea/
+
+# Dependencias (si algún día se usa Composer o npm)
+/vendor/
+node_modules/
+
+# Respaldos de base de datos (no subir datos reales)
+respaldo*.sql
+*.sql.gz

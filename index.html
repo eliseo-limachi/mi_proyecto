@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarjeta de Control</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="img/logo-auto.svg">
+</head>
+<body>
+  <nav class="menu">
+    <span class="marca"><img src="img/logo-auto.svg" alt="Logo"> Tarjeta de Control</span>
+    <div class="menu-links">
+      <a href="index.html">➕ Nuevo</a>
+      <a href="registros.php">📋 Registros</a>
+      <a href="mensajes.php">📩 Reservas</a>
+      <a href="proximos.php">🔔 Próximos</a>
+      <a href="reporte.php">💰 Reporte</a>
+    </div>
+  </nav>
+  <form class="tarjeta" action="guardar.php" method="POST">
+    <img class="logo-form" src="img/logo-auto.svg" alt="Logo">
+    <h1>Tarjeta de Control</h1>
+
+    <section class="bloque">
+      <div class="fila">
+        <label>Fecha <input type="date" name="fecha" required></label>
+        <label>Placa <input type="text" name="placa" required maxlength="15" style="text-transform:uppercase"></label>
+      </div>
+      <div class="fila">
+        <label>Aceite <input type="text" name="aceite"></label>
+        <label>SAE <input type="text" name="sae" placeholder="Ej: 10W-40"></label>
+        <label>Km <input type="number" name="km" min="0" id="km" required></label>
+      </div>
+      <div class="fila">
+        <label>Marca <input type="text" name="marca"></label>
+        <label>Cliente <input type="text" name="cliente"></label>
+        <label>Teléfono <input type="tel" name="telefono"></label>
+      </div>
+    </section>
+
+    <table class="items">
+      <thead>
+        <tr><th>Aceite</th><th>Rev.</th><th>Cambio</th><th>Litros</th><th>Precio Bs</th></tr>
+      </thead>
+      <tbody id="tabla-items"></tbody>
+    </table>
+
+    <section class="bloque">
+      <h2>Próximo cambio</h2>
+      <div class="fila">
+        <label>Fecha <input type="date" name="prox_fecha" id="prox_fecha"></label>
+        <label>Km <input type="number" name="prox_km" id="prox_km" min="0"></label>
+      </div>
+      <label class="ancho">Total a pagar (Bs) <input type="number" step="0.01" name="total" id="total" readonly></label>
+      <p class="ayuda">Se calcula solo: +5.000 km y +3 meses. Puedes cambiarlo.</p>
+      <label class="ancho">Observaciones <textarea name="observaciones" rows="3"></textarea></label>
+    </section>
+
+    <button type="submit">Guardar servicio</button>
+    <p class="gracias">Gracias por su preferencia</p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
