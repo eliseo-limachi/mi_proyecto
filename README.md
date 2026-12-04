@@ -2,7 +2,7 @@
 
 Proyecto académico con dos partes que comparten la misma base de datos:
 
-1. **Página pública** (`pajinaWEB/`): landing de **Lubricantes Sapahaqueño** con servicios, catálogo de aceites, filtros, vehículos, testimonios y formulario de reservas.
+1. **Página pública** (`pagina_web/`): landing de **Lubricantes Sapahaqueño** con servicios, catálogo de aceites, filtros, vehículos, testimonios y formulario de reservas.
 2. **Sistema interno** (raíz): **Tarjeta de Control** para registrar vehículos y servicios, ver próximos cambios, reportes y las reservas recibidas desde la web.
 
 ## Tecnologías
@@ -31,7 +31,7 @@ Mi_proyecto/
 ├── conexion.php            # Conexión MySQL configurable por variables de entorno
 ├── style.css / script.js   # Estilos y lógica del sistema interno
 ├── sql/                    # Esquema y datos de la base
-└── pajinaWEB/              # Landing completa, API y guía de estudio
+└── pagina_web/              # Landing completa, API y guía de estudio
     ├── index.php
     ├── contacto.php
     ├── landing-*.php
@@ -51,7 +51,7 @@ Mi_proyecto/
    - `sql/01-esquema-base.sql` → tablas `vehiculos`, `servicios`, `servicio_items`.
    - `sql/landing.sql` → tablas `productos_aceite` y `mensajes_contacto` + 8 productos de ejemplo.
 5. Abre las páginas:
-   - Landing: `http://localhost/Mi_proyecto/pajinaWEB/`
+   - Landing: `http://localhost/Mi_proyecto/pagina_web/`
    - Sistema interno: `http://localhost/Mi_proyecto/index.html`
    - Reservas: `http://localhost/Mi_proyecto/mensajes.php`
 
@@ -84,6 +84,27 @@ La conexión se configura con variables de entorno (`DB_HOST`, `DB_PORT`, `DB_US
 - Cabeceras de seguridad en la landing (CSP, X-Frame-Options, etc.).
 
 > El sistema interno no tiene login: está pensado para uso local. Si se publica en internet, conviene agregar autenticación y CSRF en los formularios internos.
+
+## Publicar la landing en Vercel (demo estática)
+
+Vercel **no ejecuta PHP ni MySQL**. Para mostrar el diseño se genera una versión estática:
+
+```bash
+node pagina_web/tools/build-vercel.js
+```
+
+Eso crea `pagina_web/index.html`; el formulario abre WhatsApp en lugar de guardar en MySQL.
+
+En Vercel:
+
+1. Importar el repositorio.
+2. **Root Directory:** `pagina_web`.
+3. **Framework Preset:** Other.
+4. **Build Command:** vacío.
+5. **Output Directory:** vacío (o `.`).
+6. Deploy.
+
+El sistema interno (Tarjeta de Control) y las reservas en MySQL siguen funcionando solo en XAMPP o en un hosting con PHP.
 
 ## Nota sobre GitHub Pages
 

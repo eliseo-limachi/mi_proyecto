@@ -1,0 +1,7 @@
+# Vercel solo publica la demo estatica de la landing.
+# Los archivos PHP, SQL y de documentacion no se suben al despliegue.
+*.php
+sql/
+docs/
+tools/
+README.txt
