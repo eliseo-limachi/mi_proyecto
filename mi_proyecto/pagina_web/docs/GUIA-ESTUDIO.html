@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de estudio — Lubricantes Sapahaqueño</title>
+<style>
+  :root{
+    --navy:#08131f;
+    --navy-2:#102438;
+    --gold:#d9a900;
+    --gold-soft:#f6e6b4;
+    --ink:#1b2a36;
+    --muted:#5b6b78;
+    --line:#d8e2ea;
+    --paper:#ffffff;
+    --soft:#f4f8fb;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    font-family:"Segoe UI","Calibri","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    font-size:10.6pt;
+    line-height:1.55;
+    background:var(--paper);
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  a{ color:#0b5c8a; text-decoration:none; }
+  p{ margin:0 0 .62em; }
+  strong{ color:#0d2233; }
+
+  .cover{
+    min-height:247mm;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:8mm 6mm;
+    page-break-after:always;
+    break-after:page;
+  }
+  .cover .rule{
+    width:64px;height:5px;background:var(--gold);
+    margin-bottom:16px;border-radius:3px;
+  }
+  .cover .kicker{
+    text-transform:uppercase;
+    letter-spacing:.22em;
+    font-size:9.5pt;
+    font-weight:700;
+    color:var(--muted);
+    margin-bottom:10px;
+  }
+  .cover h1{
+    font-size:36pt;
+    line-height:1.06;
+    margin:0 0 10px;
+    color:var(--navy);
+    letter-spacing:-.02em;
+  }
+  .cover .brand{
+    font-size:17pt;
+    font-weight:600;
+    color:var(--navy-2);
+    margin:0 0 22px;
+  }
+  .cover .tags{
+    font-size:9.6pt;
+    color:var(--muted);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:12px 0;
+    margin:0 0 26px;
+    line-height:1.8;
+  }
+  .cover .meta{
+    font-size:9.4pt;
+    color:var(--muted);
+    line-height:1.75;
+  }
+  .cover .meta b{ color:var(--ink); }
+
+  /* El primer h2 de <main> ya fuerza el salto de página;
+     no agregamos otro aquí para evitar una hoja en blanco. */
+  .toc-page{ }
+  .toc-page h2{
+    font-size:19pt;
+    color:var(--navy);
+    margin:0 0 14px;
+    padding-bottom:8px;
+    border-bottom:2px solid var(--gold);
+    break-before:auto;
+  }
+  .toc{
+    columns:2;
+    column-gap:24px;
+    font-size:9.9pt;
+  }
+  .toc ol{ margin:0; padding-left:18px; }
+  .toc li{ margin:0 0 5px; break-inside:avoid; }
+  .toc a{ color:var(--ink); }
+
+  main h2{
+    font-size:17pt;
+    color:var(--navy);
+    margin:0 0 12px;
+    padding-bottom:7px;
+    border-bottom:2px solid var(--gold);
+    break-before:page;
+    page-break-before:always;
+  }
+  main h3{
+    font-size:12.4pt;
+    color:var(--navy-2);
+    margin:18px 0 7px;
+    break-after:avoid;
+    page-break-after:avoid;
+  }
+  main h4{
+    font-size:11pt;
+    color:var(--navy-2);
+    margin:14px 0 6px;
+    break-after:avoid;
+  }
+  main p, main li{ orphans:2; widows:2; }
+  ul,ol{ margin:0 0 .8em; padding-left:20px; }
+  li{ margin:0 0 3px; }
+  hr{
+    border:0;
+    height:1px;
+    background:var(--line);
+    margin:16px 0;
+  }
+  blockquote{
+    margin:12px 0;
+    padding:10px 14px;
+    background:#fbf7e8;
+    border-left:4px solid var(--gold);
+    color:#3b4a56;
+    border-radius:0 6px 6px 0;
+    break-inside:avoid;
+  }
+  blockquote p:last-child{ margin-bottom:0; }
+
+  code{
+    font-family:"Consolas","Cascadia Mono","Courier New",monospace;
+    font-size:.9em;
+    background:#eef3f7;
+    border:1px solid #dbe6ee;
+    border-radius:4px;
+    padding:1px 4px;
+    color:#123449;
+  }
+  .code-card{
+    position:relative;
+    margin:10px 0 14px;
+    background:#f7fafc;
+    border:1px solid #dbe6ee;
+    border-left:4px solid var(--gold);
+    border-radius:6px;
+    padding:10px 12px 8px;
+    break-inside:avoid;
+    page-break-inside:avoid;
+  }
+  .code-lang{
+    position:absolute;
+    top:6px;
+    right:8px;
+    font-family:"Segoe UI",Arial,sans-serif;
+    font-size:7.4pt;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:#7a8a97;
+  }
+  .code-card pre{
+    margin:0;
+    padding:4px 0;
+    white-space:pre-wrap;
+    overflow-wrap:anywhere;
+    word-break:break-word;
+  }
+  .code-card code{
+    background:none;
+    border:0;
+    padding:0;
+    font-size:8.9pt;
+    line-height:1.5;
+    color:#17313f;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:10px 0 16px;
+    font-size:9.2pt;
+    break-inside:auto;
+  }
+  thead{ display:table-header-group; }
+  tr{ break-inside:avoid; page-break-inside:avoid; }
+  th,td{
+    border:1px solid #d3e0e8;
+    padding:6px 8px;
+    vertical-align:top;
+    text-align:left;
+  }
+  th{
+    background:#e9f2f8;
+    color:#0d2233;
+    font-weight:700;
+  }
+  tbody tr:nth-child(even){ background:#f8fbfd; }
+  td code, th code{ font-size:.88em; }
+
+  .toc a, main a{ text-decoration:underline; text-decoration-color:#b9d3e2; }
+
+  @page{
+    size:A4;
+    margin:16mm 15mm 16mm;
+  }
+  @media print{
+    body{ font-size:10.2pt; }
+    .cover{ min-height:255mm; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="rule"></div>
+  <div class="kicker">Guía de estudio del proyecto</div>
+  <h1>Guía de estudio</h1>
+  <div class="brand">Lubricantes Sapahaqueño</div>
+  <div class="tags">
+    PHP · MySQL / MariaDB · API JSON · Servidor Apache · Seguridad web<br>
+    Cloud (preparado) · Contenedores (ejemplo didáctico) · HTML · CSS · JavaScript
+  </div>
+  <div class="meta">
+    <b>Proyecto:</b> landing page de Lubricantes Sapahaqueño<br>
+    <b>Ruta:</b> C:\xampp\htdocs\Mi_proyecto\pajinaWEB<br>
+    <b>Fecha:</b> diciembre de 2026<br>
+    <b>Contenido:</b> tecnologías usadas, códigos principales, seguridad,<br>
+    despliegue, autoevaluación y glosario.
+  </div>
+</header>
+
+<section class="toc-page">
+  <h2>Índice</h2>
+  <nav class="toc">
+    <ol>
+      <li><a href="#s1">1. Resumen: qué se usó y qué no</a></li>
+      <li><a href="#s2">2. Arquitectura general</a></li>
+      <li><a href="#s3">3. Mapa de archivos</a></li>
+      <li><a href="#s4">4. PHP</a></li>
+      <li><a href="#s5">5. MySQL</a></li>
+      <li><a href="#s6">6. API</a></li>
+      <li><a href="#s7">7. Servidor</a></li>
+      <li><a href="#s8">8. Cloud</a></li>
+      <li><a href="#s9">9. Seguridad</a></li>
+      <li><a href="#s10">10. Contenedores</a></li>
+      <li><a href="#s11">11. Frontend: HTML, CSS y JavaScript</a></li>
+      <li><a href="#s12">12. Flujo del formulario de contacto (paso a paso)</a></li>
+      <li><a href="#s13">13. Cómo ejecutar el proyecto desde cero</a></li>
+      <li><a href="#s14">14. Preguntas de autoevaluación</a></li>
+      <li><a href="#s15">15. Checklist de seguridad para producción</a></li>
+      <li><a href="#s16">16. Glosario</a></li>
+      <li><a href="#s17">17. Resumen para una exposición</a></li>
+      <li><a href="#s18">18. Comandos útiles de verificación</a></li>
+      <li><a href="#s19">19. Conclusión</a></li>
+    </ol>
+  </nav>
+</section>
+
+<main>
+<p>Esta guía explica <strong>qué tecnologías se usaron realmente</strong> en la landing page, <strong>cuáles solo quedaron preparadas</strong> y <strong>cuáles no se usaron</strong>. Incluye los códigos más importantes para estudiar, entender y exponer el proyecto.</p>
+<blockquote><p>Ruta del proyecto: <code>C:\xampp\htdocs\Mi_proyecto\pajinaWEB</code></p>
+<p>URL local: <code>http://localhost/Mi_proyecto/pajinaWEB/</code></p></blockquote>
+<h2 id="s1">1. Resumen: qué se usó y qué no</h2>
+<table>
+<thead><tr>
+<th>Tecnología</th>
+<th>¿Se usó?</th>
+<th>Nivel</th>
+<th>Dónde / para qué</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>PHP</strong></td>
+<td>✅ Sí</td>
+<td>Implementado</td>
+<td><code>index.php</code>, <code>contacto.php</code>, <code>landing-*.php</code>, <code>api/landing.php</code></td>
+</tr>
+<tr>
+<td><strong>MySQL / MariaDB</strong></td>
+<td>✅ Sí</td>
+<td>Implementado</td>
+<td>Base <code>tarjeta_control</code>; tablas <code>productos_aceite</code>, <code>mensajes_contacto</code> y tablas del sistema anterior</td>
+</tr>
+<tr>
+<td><strong>API JSON</strong></td>
+<td>✅ Sí</td>
+<td>Implementado</td>
+<td><code>api/landing.php</code> (solo lectura: stats y productos)</td>
+</tr>
+<tr>
+<td><strong>Servidor Apache</strong></td>
+<td>✅ Sí</td>
+<td>Local con XAMPP</td>
+<td>Apache 2.4 sirve los archivos desde <code>htdocs</code></td>
+</tr>
+<tr>
+<td><strong>Cloud</strong></td>
+<td>⚠️ No desplegado</td>
+<td>Preparado</td>
+<td>Conexión por variables de entorno (<code>DB_HOST</code>, etc.); no hay deploy real</td>
+</tr>
+<tr>
+<td><strong>Contenedores</strong></td>
+<td>❌ No usados</td>
+<td>Solo ejemplo didáctico</td>
+<td>El proyecto corre en XAMPP; al final hay un ejemplo Docker para estudiar</td>
+</tr>
+<tr>
+<td><strong>Seguridad web</strong></td>
+<td>✅ Sí</td>
+<td>Implementado</td>
+<td>Headers, CSRF, prepared statements, escape de salida, validación, honeypot, rate limit</td>
+</tr>
+<tr>
+<td><strong>HTML / CSS / JavaScript</strong></td>
+<td>✅ Sí</td>
+<td>Implementado</td>
+<td><code>index.php</code>, <code>assets/landing.css</code>, <code>assets/landing.js</code></td>
+</tr>
+</tbody></table>
+<h3>Conclusión corta</h3>
+<ul>
+<li><strong>PHP + MySQL + API + Apache + Seguridad:</strong> sí, están implementados.</li>
+<li><strong>Cloud:</strong> no se hizo un despliegue, pero el código está preparado para usar variables de entorno.</li>
+<li><strong>Contenedores:</strong> no se usaron. Se incluye un ejemplo educativo al final, marcado como <strong>NO usado en el proyecto</strong>.</li>
+</ul>
+<h2 id="s2">2. Arquitectura general</h2>
+<div class="code-card"><pre><code>Navegador
+   │
+   ├── GET /pajinaWEB/  ──────────────► Apache ─► index.php
+   │                                                │
+   │                                                ├─ landing-bootstrap.php
+   │                                                │    ├─ sesión segura
+   │                                                │    ├─ headers de seguridad
+   │                                                │    └─ CSRF / flash / rate limit
+   │                                                │
+   │                                                └─ landing-data.php
+   │                                                     ├─ conexión MySQL
+   │                                                     ├─ estadísticas
+   │                                                     ├─ productos
+   │                                                     └─ helpers (WhatsApp, dinero, escape)
+   │
+   ├── POST /pajinaWEB/contacto.php ──► valida y guarda en MySQL
+   │
+   ├── GET /pajinaWEB/api/landing.php ► responde JSON
+   │
+   └── GET assets/*.css, *.js, img/* ► archivos estáticos</code></pre></div>
+<h3>Flujo de una visita normal</h3>
+<ol>
+<li>El navegador pide <code>/pajinaWEB/</code>.</li>
+<li>Apache busca <code>index.php</code> (por el <code>DirectoryIndex</code>).</li>
+<li><code>index.php</code> carga <code>landing-bootstrap.php</code>.</li>
+<li>El bootstrap inicia la sesión, manda cabeceras de seguridad y carga <code>landing-data.php</code>.</li>
+<li><code>landing-data.php</code> se conecta a MySQL y obtiene estadísticas y productos.</li>
+<li><code>index.php</code> mezcla PHP + HTML y muestra la página.</li>
+<li>El navegador carga CSS, JavaScript e imágenes.</li>
+<li>Si el usuario envía el formulario, va a <code>contacto.php</code>.</li>
+<li><code>contacto.php</code> valida, guarda en MySQL y redirige con un mensaje flash.</li>
+</ol>
+<h2 id="s3">3. Mapa de archivos</h2>
+<table>
+<thead><tr>
+<th>Archivo</th>
+<th>Función</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><code>index.php</code></td>
+<td>Vista principal de la landing. Contiene HTML y PHP embebido.</td>
+</tr>
+<tr>
+<td><code>landing-config.php</code></td>
+<td>Configuración editable: marca, teléfono, WhatsApp, correo, dirección, horario.</td>
+</tr>
+<tr>
+<td><code>landing-bootstrap.php</code></td>
+<td>Arranque seguro: sesión, cabeceras, CSRF, mensajes flash, rate limit, función de escape.</td>
+</tr>
+<tr>
+<td><code>landing-data.php</code></td>
+<td>Conexión a MySQL, consultas de estadísticas/productos, datos de respaldo, créditos y helpers.</td>
+</tr>
+<tr>
+<td><code>contacto.php</code></td>
+<td>Controlador del formulario: valida, guarda y redirige.</td>
+</tr>
+<tr>
+<td><code>api/landing.php</code></td>
+<td>API pública de solo lectura que devuelve JSON.</td>
+</tr>
+<tr>
+<td><code>sql/landing.sql</code></td>
+<td>Crea las tablas nuevas y carga los productos de ejemplo.</td>
+</tr>
+<tr>
+<td><code>sql/01-esquema-base.sql</code></td>
+<td>Esquema base del sistema anterior (vehículos, servicios, ítems).</td>
+</tr>
+<tr>
+<td><code>assets/landing.css</code></td>
+<td>Diseño visual responsive.</td>
+</tr>
+<tr>
+<td><code>assets/landing.js</code></td>
+<td>Menú móvil, animaciones, filtros, contadores y validación del formulario.</td>
+</tr>
+<tr>
+<td><code>img/landing/</code></td>
+<td>Fotos de aceites, autos, taller y filtros.</td>
+</tr>
+<tr>
+<td><code>img/landing/filtros/</code></td>
+<td>Fotos de filtros de aire, aceite y combustible.</td>
+</tr>
+<tr>
+<td><code>img/landing/prod-*.svg</code></td>
+<td>Ilustraciones de envases de 1 L, 4 L, 5 L y 20 L.</td>
+</tr>
+<tr>
+<td><code>../conexion.php</code></td>
+<td>Conexión del sistema anterior, adaptada para aceptar variables de entorno.</td>
+</tr>
+</tbody></table>
+<h2 id="s4">4. PHP</h2>
+<h3>4.1 Tipado estricto</h3>
+<p>Todos los archivos principales empiezan con:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>&lt;?php
+declare(strict_types=1);</code></pre></div>
+<p><strong>Qué hace:</strong> obliga a que PHP respete los tipos declarados en funciones y parámetros. Ayuda a detectar errores temprano.</p>
+<p><strong>Ejemplo:</strong></p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_money(float $valor, string $moneda = 'Bs'): string
+{
+    return $moneda . ' ' . number_format($valor, 0, ',', '.');
+}</code></pre></div>
+<ul>
+<li><code>float $valor</code>: solo acepta números decimales.</li>
+<li><code>string $moneda = 'Bs'</code>: valor por defecto.</li>
+<li><code>: string</code>: la función debe devolver texto.</li>
+</ul>
+<hr>
+<h3>4.2 Separación de responsabilidades</h3>
+<p>El proyecto no mete todo en un solo archivo. Se separa así:</p>
+<table>
+<thead><tr>
+<th>Capa</th>
+<th>Archivo</th>
+<th>Responsabilidad</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Configuración</td>
+<td><code>landing-config.php</code></td>
+<td>Datos editables del negocio.</td>
+</tr>
+<tr>
+<td>Infraestructura</td>
+<td><code>landing-bootstrap.php</code></td>
+<td>Sesión, headers, CSRF, helpers.</td>
+</tr>
+<tr>
+<td>Datos</td>
+<td><code>landing-data.php</code></td>
+<td>Conexión y consultas a MySQL.</td>
+</tr>
+<tr>
+<td>Vista</td>
+<td><code>index.php</code></td>
+<td>HTML que ve el usuario.</td>
+</tr>
+<tr>
+<td>Controlador</td>
+<td><code>contacto.php</code></td>
+<td>Procesa el formulario.</td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>api/landing.php</code></td>
+<td>Respuesta JSON.</td>
+</tr>
+</tbody></table>
+<p>Esto se parece al patrón <strong>MVC simplificado</strong>: modelo/datos, vista y controlador separados.</p>
+<hr>
+<h3>4.3 Carga de archivos con <code>require</code> y <code>__DIR__</code></h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>require __DIR__ . '/landing-bootstrap.php';</code></pre></div>
+<ul>
+<li><code>require</code> detiene la ejecución si el archivo no existe.</li>
+<li><code>__DIR__</code> devuelve la carpeta del archivo actual.</li>
+<li>Así se evita depender de la carpeta desde donde se ejecuta PHP.</li>
+</ul>
+<hr>
+<h3>4.4 Escapado de salida (protección contra XSS)</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_e(mixed $valor): string
+{
+    return htmlspecialchars((string)$valor, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}</code></pre></div>
+<p>Se usa en la vista así:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>&lt;h1&gt;&lt;?= landing_e($config['marca']) ?&gt;&lt;/h1&gt;</code></pre></div>
+<p><strong>Por qué es importante:</strong> si un dato contiene <code>&lt;script&gt;alert('xss')&lt;/script&gt;</code>, <code>htmlspecialchars</code> lo convierte en texto seguro y no se ejecuta.</p>
+<p><strong>Regla de estudio:</strong> todo dato que venga de la base de datos, del usuario o de la configuración debe escaparse antes de imprimirse en HTML.</p>
+<hr>
+<h3>4.5 Arreglos y bucles en la vista</h3>
+<p>Los servicios, autos, pasos y productos se guardan en arreglos PHP y se recorren con <code>foreach</code>:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>&lt;?php foreach ($servicios as $s): ?&gt;
+    &lt;article class=&quot;service-card&quot;&gt;
+        &lt;h3&gt;&lt;?= landing_e($s['titulo']) ?&gt;&lt;/h3&gt;
+        &lt;p&gt;&lt;?= landing_e($s['texto']) ?&gt;&lt;/p&gt;
+    &lt;/article&gt;
+&lt;?php endforeach; ?&gt;</code></pre></div>
+<p>Esto permite generar HTML repetitivo sin copiar y pegar.</p>
+<hr>
+<h3>4.6 Patrón “fallback” (respaldo)</h3>
+<p>Si MySQL no está disponible, la página no se rompe: usa un catálogo de respaldo.</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_products(?mysqli $conn): array
+{
+    $fallback = [
+        [
+            'id' =&gt; 1,
+            'nombre' =&gt; 'Sintético 5W-30',
+            'marca' =&gt; 'Lubricantes Sapahaqueño',
+            'tipo' =&gt; 'Sintético',
+            'presentacion' =&gt; 'Botella',
+            'litros' =&gt; 1,
+            'precio' =&gt; 90,
+            'imagen' =&gt; 'img/landing/prod-botella.svg',
+            'destacado' =&gt; 1,
+        ],
+        // ... más productos
+    ];
+
+    if (!$conn) {
+        return $fallback;
+    }
+
+    try {
+        $res = $conn-&gt;query(
+            'SELECT id, nombre, marca, tipo, presentacion, litros, precio, imagen, destacado
+               FROM productos_aceite
+              WHERE activo = 1
+              ORDER BY destacado DESC, precio ASC'
+        );
+
+        if ($res &amp;&amp; $res-&gt;num_rows &gt; 0) {
+            return $res-&gt;fetch_all(MYSQLI_ASSOC);
+        }
+    } catch (Throwable $e) {
+        // Se usa el catálogo de respaldo.
+    }
+
+    return $fallback;
+}</code></pre></div>
+<p><strong>Concepto:</strong> <em>degradación elegante</em>. Si falla una dependencia, el sitio sigue mostrando contenido útil.</p>
+<hr>
+<h3>4.7 Configuración centralizada</h3>
+<p><code>landing-config.php</code> devuelve un arreglo:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>return [
+    'marca'         =&gt; 'Lubricantes Sapahaqueño',
+    'eslogan'       =&gt; 'Cambio de aceite y mantenimiento profesional para tu vehículo',
+    'eslogan_corto' =&gt; 'Lubricantes &amp; taller',
+    'ciudad'        =&gt; 'La Paz, Bolivia',
+    'telefono'      =&gt; '+591 699 87118',
+    'whatsapp'      =&gt; '59169987118',
+    'email'         =&gt; 'contacto@lubricantesapahaqueno.bo',
+    'direccion'     =&gt; 'Av. 6 de Agosto #123, Sopocachi',
+    'horario'       =&gt; 'Lun a Sáb · 08:00 a 19:00',
+    'fundacion'     =&gt; 2014,
+    'moneda'        =&gt; 'Bs',
+];</code></pre></div>
+<p><strong>Ventaja:</strong> cambiar el teléfono o el nombre del taller se hace en <strong>un solo lugar</strong>, no en 20 archivos.</p>
+<hr>
+<h3>4.8 Generación de enlaces de WhatsApp</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_whatsapp_url(array $config, string $mensaje): string
+{
+    $numero = preg_replace('/\D+/', '', (string)($config['whatsapp'] ?? ''));
+
+    if ($numero === '') {
+        return '#contacto';
+    }
+
+    return 'https://wa.me/' . $numero . '?text=' . rawurlencode($mensaje);
+}</code></pre></div>
+<ul>
+<li><code>preg_replace('/\D+/', '', ...)</code> deja solo números.</li>
+<li><code>rawurlencode()</code> codifica espacios, tildes y símbolos para que el mensaje viaje seguro en la URL.</li>
+</ul>
+<p>Ejemplo generado:</p>
+<div class="code-card"><pre><code>https://wa.me/59169987118?text=Hola%2C%20quiero%20agendar...</code></pre></div>
+<h2 id="s5">5. MySQL</h2>
+<h3>5.1 Conexión con <code>mysqli</code></h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_db(): ?mysqli
+{
+    static $conn = null;
+    static $tried = false;
+
+    if ($tried) {
+        return $conn;
+    }
+    $tried = true;
+
+    mysqli_report(MYSQLI_REPORT_OFF);
+
+    try {
+        $conn = @new mysqli(
+            getenv('DB_HOST') ?: 'localhost',
+            getenv('DB_USER') ?: 'root',
+            getenv('DB_PASS') ?: '',
+            getenv('DB_NAME') ?: 'tarjeta_control',
+            (int)(getenv('DB_PORT') ?: 3306)
+        );
+
+        if ($conn-&gt;connect_errno) {
+            $conn = null;
+            return null;
+        }
+
+        $conn-&gt;set_charset('utf8mb4');
+    } catch (Throwable $e) {
+        $conn = null;
+    }
+
+    return $conn;
+}</code></pre></div>
+<p><strong>Conceptos importantes:</strong></p>
+<ul>
+<li><code>static $conn</code>: reutiliza la misma conexión durante la petición.</li>
+<li><code>static $tried</code>: evita intentar conectar muchas veces.</li>
+<li><code>getenv(...)</code>: permite configurar la conexión con variables de entorno (útil para cloud/Docker).</li>
+<li><code>set_charset('utf8mb4')</code>: soporta tildes, ñ y emojis correctamente.</li>
+<li><code>?mysqli</code>: el tipo de retorno puede ser <code>mysqli</code> o <code>null</code>.</li>
+<li><code>try/catch</code>: si hay un error, no se muestra al usuario; se devuelve <code>null</code>.</li>
+</ul>
+<hr>
+<h3>5.2 Consultas preparadas (evitan inyección SQL)</h3>
+<h4>Ejemplo 1: suma de ingresos del mes</h4>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$stmt = $conn-&gt;prepare(
+    &quot;SELECT COALESCE(SUM(total), 0) AS t
+       FROM servicios
+      WHERE DATE_FORMAT(fecha, '%Y-%m') = ?&quot;
+);
+
+if ($stmt) {
+    $mes = date('Y-m');
+    $stmt-&gt;bind_param('s', $mes);
+    $stmt-&gt;execute();
+    $row = $stmt-&gt;get_result()-&gt;fetch_assoc();
+    $stats['ingresos_mes'] = (float)($row['t'] ?? 0);
+    $stmt-&gt;close();
+}</code></pre></div>
+<ul>
+<li><code>?</code> es el marcador de posición.</li>
+<li><code>bind_param('s', $mes)</code> envía el valor como texto.</li>
+<li>El valor <strong>nunca</strong> se concatena directamente en el SQL.</li>
+</ul>
+<h4>Ejemplo 2: guardar un mensaje de contacto</h4>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$stmt = $conn-&gt;prepare(
+    'INSERT INTO mensajes_contacto
+        (nombre, telefono, email, servicio, mensaje, ip)
+     VALUES (?, ?, ?, ?, ?, ?)'
+);
+
+$stmt-&gt;bind_param(
+    'ssssss',
+    $nombre,
+    $telefono,
+    $emailParam,
+    $servicio,
+    $mensaje,
+    $ipParam
+);
+
+$stmt-&gt;execute();
+$stmt-&gt;close();</code></pre></div>
+<p><strong>Por qué es seguro:</strong> aunque el usuario escriba <code>' OR 1=1 --</code>, MySQL lo trata como texto, no como código SQL.</p>
+<hr>
+<h3>5.3 Consultas de lectura</h3>
+<p>Conteo de servicios y vehículos:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$res = $conn-&gt;query('SELECT COUNT(*) AS n FROM servicios');
+if ($res) {
+    $stats['servicios'] = (int)($res-&gt;fetch_assoc()['n'] ?? 0);
+}
+
+$res = $conn-&gt;query('SELECT COUNT(*) AS n FROM vehiculos');
+if ($res) {
+    $stats['vehiculos'] = (int)($res-&gt;fetch_assoc()['n'] ?? 0);
+}</code></pre></div>
+<p>Próximos mantenimientos (último servicio por vehículo):</p>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>SELECT COUNT(*) AS n
+  FROM servicios s
+ WHERE s.id = (
+        SELECT MAX(id)
+          FROM servicios
+         WHERE vehiculo_id = s.vehiculo_id
+       )
+   AND s.prox_fecha IS NOT NULL
+   AND s.prox_fecha &lt;= DATE_ADD(CURDATE(), INTERVAL 15 DAY)</code></pre></div>
+<p><strong>Qué hace:</strong> cuenta los vehículos cuyo <strong>último servicio</strong> tiene una fecha próxima dentro de los siguientes 15 días.</p>
+<hr>
+<h3>5.4 Esquema de las tablas nuevas</h3>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>CREATE TABLE IF NOT EXISTS productos_aceite (
+    id            INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    nombre        VARCHAR(120) NOT NULL,
+    marca         VARCHAR(80)  NOT NULL DEFAULT 'Lubricantes Sapahaqueño',
+    tipo          ENUM('Sintético','Semisintético','Mineral','Alto kilometraje')
+                  NOT NULL DEFAULT 'Sintético',
+    presentacion  VARCHAR(40)  NOT NULL,
+    litros        DECIMAL(5,2) NOT NULL,
+    precio        DECIMAL(10,2) NOT NULL,
+    imagen        VARCHAR(200) NOT NULL DEFAULT '',
+    destacado     TINYINT(1)   NOT NULL DEFAULT 0,
+    activo        TINYINT(1)   NOT NULL DEFAULT 1,
+    creado_en     TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_activo_tipo (activo, tipo)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS mensajes_contacto (
+    id         INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    nombre     VARCHAR(100) NOT NULL,
+    telefono   VARCHAR(30)  NOT NULL,
+    email      VARCHAR(120) NULL,
+    servicio   VARCHAR(80)  NULL,
+    mensaje    TEXT         NOT NULL,
+    ip         VARCHAR(45)  NULL,
+    creado_en  DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_creado (creado_en)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;</code></pre></div>
+<p><strong>Detalles para estudiar:</strong></p>
+<ul>
+<li><code>INT UNSIGNED</code>: IDs positivos, sin negativos.</li>
+<li><code>AUTO_INCREMENT</code>: MySQL asigna el siguiente número.</li>
+<li><code>DECIMAL(10,2)</code>: ideal para dinero; evita errores de redondeo de <code>FLOAT</code>.</li>
+<li><code>ENUM</code>: limita los valores posibles de <code>tipo</code>.</li>
+<li><code>TINYINT(1)</code>: se usa como booleano (0/1).</li>
+<li><code>TIMESTAMP</code> / <code>DATETIME</code>: fechas automáticas.</li>
+<li><code>PRIMARY KEY</code>: identifica cada fila.</li>
+<li><code>KEY idx_activo_tipo</code>: índice para acelerar búsquedas por <code>activo</code> y <code>tipo</code>.</li>
+<li><code>ENGINE=InnoDB</code>: soporta transacciones y claves foráneas.</li>
+<li><code>utf8mb4</code>: conjunto de caracteres completo (tildes, ñ, emojis).</li>
+<li><code>COLLATE utf8mb4_unicode_ci</code>: comparaciones sin distinguir mayúsculas/minúsculas.</li>
+</ul>
+<hr>
+<h3>5.5 Cargar la base de datos</h3>
+<p>Desde PowerShell, con XAMPP:</p>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>&amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 tarjeta_control &lt; &quot;C:\xampp\htdocs\Mi_proyecto\sql\01-esquema-base.sql&quot;
+
+&amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 tarjeta_control &lt; &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\sql\landing.sql&quot;</code></pre></div>
+<blockquote><p>En PowerShell, <code>&lt;</code> puede no funcionar directamente. Si falla, usa:</p>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>Get-Content &quot;ruta\landing.sql&quot; -Raw | &amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 tarjeta_control</code></pre></div></blockquote>
+<p>Verificar:</p>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>USE tarjeta_control;
+SHOW TABLES;
+SELECT * FROM productos_aceite;
+SELECT * FROM mensajes_contacto;</code></pre></div>
+<hr>
+<h3>5.6 Buenas prácticas de MySQL para producción</h3>
+<ul>
+<li>No usar <code>root</code> sin contraseña. Crear un usuario dedicado:</li>
+</ul>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>CREATE USER 'lubri_app'@'localhost' IDENTIFIED BY 'una_clave_segura';
+GRANT SELECT, INSERT ON tarjeta_control.productos_aceite TO 'lubri_app'@'localhost';
+GRANT SELECT, INSERT ON tarjeta_control.mensajes_contacto TO 'lubri_app'@'localhost';
+FLUSH PRIVILEGES;</code></pre></div>
+<ul>
+<li>Aplicar el <strong>principio de mínimo privilegio</strong>: la web pública solo necesita <code>SELECT</code> e <code>INSERT</code>.</li>
+<li>Hacer respaldos periódicos con <code>mysqldump</code>.</li>
+<li>No exponer el puerto 3306 a Internet.</li>
+</ul>
+<h2 id="s6">6. API</h2>
+<h3>6.1 Endpoint</h3>
+<div class="code-card"><pre><code>GET /pajinaWEB/api/landing.php?recurso=todo
+GET /pajinaWEB/api/landing.php?recurso=stats
+GET /pajinaWEB/api/landing.php?recurso=productos</code></pre></div>
+<h3>6.2 Código principal</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>header('Content-Type: application/json; charset=utf-8');
+header('X-Content-Type-Options: nosniff');
+header('Referrer-Policy: no-referrer');
+header('Cache-Control: public, max-age=60');
+header('X-Robots-Tag: noindex');
+
+$metodo = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+
+if (!in_array($metodo, ['GET', 'HEAD'], true)) {
+    http_response_code(405);
+    header('Allow: GET, HEAD');
+    echo json_encode(['ok' =&gt; false, 'error' =&gt; 'Método no permitido.']);
+    exit;
+}</code></pre></div>
+<p>Luego se elige el recurso:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$recurso = strtolower(trim((string)($_GET['recurso'] ?? 'todo')));
+
+if ($recurso === 'todo' || $recurso === 'stats') {
+    $stats = landing_stats($conn);
+    $respuesta['stats'] = [
+        'servicios' =&gt; $stats['servicios'],
+        'vehiculos' =&gt; $stats['vehiculos'],
+        'proximos'  =&gt; $stats['proximos'],
+        // No se expone el ingreso mensual en la API pública.
+    ];
+}
+
+if ($recurso === 'todo' || $recurso === 'productos') {
+    foreach (landing_products($conn) as $p) {
+        $productos[] = [
+            'id'           =&gt; (int)$p['id'],
+            'nombre'       =&gt; (string)$p['nombre'],
+            'marca'        =&gt; (string)$p['marca'],
+            'tipo'         =&gt; (string)$p['tipo'],
+            'presentacion' =&gt; (string)$p['presentacion'],
+            'litros'       =&gt; (float)$p['litros'],
+            'precio'       =&gt; (float)$p['precio'],
+            'imagen'       =&gt; (string)$p['imagen'],
+        ];
+    }
+    $respuesta['productos'] = $productos;
+}</code></pre></div>
+<h3>6.3 Respuesta de ejemplo</h3>
+<div class="code-card"><span class="code-lang">json</span><pre><code>{
+  &quot;ok&quot;: true,
+  &quot;marca&quot;: &quot;Lubricantes Sapahaqueño&quot;,
+  &quot;moneda&quot;: &quot;Bs&quot;,
+  &quot;generado&quot;: &quot;2026-12-02T03:05:22+00:00&quot;,
+  &quot;stats&quot;: {
+    &quot;servicios&quot;: 2,
+    &quot;vehiculos&quot;: 1,
+    &quot;proximos&quot;: 0
+  }
+}</code></pre></div>
+<h3>6.4 Códigos HTTP usados</h3>
+<table>
+<thead><tr>
+<th>Código</th>
+<th>Significado</th>
+<th>Cuándo</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><code>200 OK</code></td>
+<td>Todo bien</td>
+<td>Consulta correcta</td>
+</tr>
+<tr>
+<td><code>400 Bad Request</code></td>
+<td>Recurso no válido</td>
+<td><code>?recurso=otra-cosa</code></td>
+</tr>
+<tr>
+<td><code>405 Method Not Allowed</code></td>
+<td>Método no permitido</td>
+<td>POST a la API</td>
+</tr>
+</tbody></table>
+<h3>6.5 Cómo probar la API</h3>
+<p>En el navegador:</p>
+<div class="code-card"><pre><code>http://localhost/Mi_proyecto/pajinaWEB/api/landing.php?recurso=stats</code></pre></div>
+<p>En PowerShell:</p>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>Invoke-RestMethod &quot;http://localhost/Mi_proyecto/pajinaWEB/api/landing.php?recurso=productos&quot;</code></pre></div>
+<h2 id="s7">7. Servidor</h2>
+<h3>7.1 XAMPP + Apache</h3>
+<p>El proyecto se ejecuta en <strong>XAMPP</strong> con estas versiones (verificadas en este equipo):</p>
+<ul>
+<li><strong>Apache 2.4.58</strong> sirve los archivos.</li>
+<li><strong>MariaDB 10.4.32</strong> guarda los datos (compatible con MySQL).</li>
+<li><strong>PHP 8.2.12</strong> ejecuta el código del servidor.</li>
+<li>La carpeta pública es <code>C:\xampp\htdocs\</code>.</li>
+<li>El proyecto está en <code>C:\xampp\htdocs\Mi_proyecto\pajinaWEB</code>.</li>
+</ul>
+<p>Cuando entras a <code>http://localhost/Mi_proyecto/pajinaWEB/</code>, Apache busca un archivo índice. Normalmente prioriza <code>index.php</code>, por eso la landing se abre automáticamente.</p>
+<h3>7.2 Cómo iniciar</h3>
+<ol>
+<li>Abrir <strong>XAMPP Control Panel</strong>.</li>
+<li>Iniciar <strong>Apache</strong>.</li>
+<li>Iniciar <strong>MySQL</strong>.</li>
+<li>Abrir el navegador en:</li>
+</ol>
+<p><code>http://localhost/Mi_proyecto/pajinaWEB/</code></p>
+<h3>7.3 Servidor PHP integrado (alternativa)</h3>
+<p>También se puede probar sin Apache:</p>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>cd C:\xampp\htdocs\Mi_proyecto
+C:\xampp\php\php.exe -S localhost:8000 -t pajinaWEB</code></pre></div>
+<p>Luego abrir:</p>
+<div class="code-card"><pre><code>http://localhost:8000/</code></pre></div>
+<blockquote><p>El servidor integrado de PHP es solo para desarrollo. No se usa en producción.</p></blockquote>
+<h3>7.4 Qué faltaría para un servidor real</h3>
+<ul>
+<li>Dominio y DNS.</li>
+<li>HTTPS con certificado (Let's Encrypt).</li>
+<li>Configurar <code>display_errors = Off</code> en producción.</li>
+<li>Registrar errores en un archivo de log.</li>
+<li>Firewall y actualizaciones del sistema.</li>
+<li>Backups automáticos.</li>
+<li>Monitoreo (por ejemplo, UptimeRobot, Grafana, Sentry).</li>
+</ul>
+<h2 id="s8">8. Cloud</h2>
+<h3>8.1 ¿Se usó cloud?</h3>
+<p><strong>No.</strong> El proyecto se ejecutó localmente en XAMPP. No se contrató ningún servidor en la nube ni se publicó en Internet.</p>
+<h3>8.2 ¿Qué sí se preparó?</h3>
+<p>La conexión a MySQL acepta <strong>variables de entorno</strong>:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$conn = @new mysqli(
+    getenv('DB_HOST') ?: 'localhost',
+    getenv('DB_USER') ?: 'root',
+    getenv('DB_PASS') ?: '',
+    getenv('DB_NAME') ?: 'tarjeta_control',
+    (int)(getenv('DB_PORT') ?: 3306)
+);</code></pre></div>
+<p>También en <code>conexion.php</code>:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$host = getenv(&quot;DB_HOST&quot;) ?: &quot;localhost&quot;;
+$port = (int)(getenv(&quot;DB_PORT&quot;) ?: 3306);
+$user = getenv(&quot;DB_USER&quot;) ?: &quot;root&quot;;
+$pass = getenv(&quot;DB_PASS&quot;) ?: &quot;&quot;;
+$db   = getenv(&quot;DB_NAME&quot;) ?: &quot;tarjeta_control&quot;;</code></pre></div>
+<p><strong>Ventaja:</strong> el mismo código funciona en local y en la nube sin cambiar archivos. Solo cambias las variables de entorno.</p>
+<h3>8.3 Idea de despliegue en cloud (conceptual)</h3>
+<div class="code-card"><pre><code>Usuario
+  │ HTTPS
+  ▼
+Servicio de hosting PHP (Render, Railway, Azure App Service, etc.)
+  │
+  ├── Variables de entorno:
+  │     DB_HOST, DB_PORT, DB_USER, DB_PASS, DB_NAME
+  │
+  ▼
+Base de datos gestionada (MySQL en la nube)</code></pre></div>
+<p>Buenas prácticas:</p>
+<ul>
+<li>Guardar secretos en el panel de variables de entorno, <strong>nunca</strong> en el repositorio.</li>
+<li>Usar HTTPS obligatorio.</li>
+<li>Separar la base de datos del servidor web.</li>
+<li>Usar un usuario de base de datos con permisos mínimos.</li>
+<li>Configurar backups automáticos.</li>
+<li>Usar un servicio de archivos/objetos para imágenes si la app crece.</li>
+</ul>
+<h3>8.4 Lo que no se hizo</h3>
+<ul>
+<li>No hay deploy real.</li>
+<li>No hay dominio.</li>
+<li>No hay certificado SSL.</li>
+<li>No hay CI/CD.</li>
+<li>No hay monitoreo en la nube.</li>
+</ul>
+<h2 id="s9">9. Seguridad</h2>
+<h3>9.1 Amenazas y defensas</h3>
+<table>
+<thead><tr>
+<th>Amenaza</th>
+<th>Defensa usada</th>
+<th>Archivo</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Inyección SQL</td>
+<td>Consultas preparadas (<code>prepare</code> + <code>bind_param</code>)</td>
+<td><code>contacto.php</code>, <code>landing-data.php</code></td>
+</tr>
+<tr>
+<td>XSS (scripts maliciosos)</td>
+<td><code>htmlspecialchars</code> con <code>landing_e()</code></td>
+<td><code>landing-bootstrap.php</code>, <code>index.php</code></td>
+</tr>
+<tr>
+<td>CSRF (formulario falso)</td>
+<td>Token CSRF + <code>hash_equals</code></td>
+<td><code>landing-bootstrap.php</code>, <code>contacto.php</code></td>
+</tr>
+<tr>
+<td>Robo de sesión</td>
+<td>Cookie <code>HttpOnly</code>, <code>SameSite=Lax</code>, <code>Secure</code> si hay HTTPS</td>
+<td><code>landing-bootstrap.php</code></td>
+</tr>
+<tr>
+<td>Clickjacking</td>
+<td><code>X-Frame-Options</code> + CSP <code>frame-ancestors</code></td>
+<td><code>landing-bootstrap.php</code></td>
+</tr>
+<tr>
+<td>MIME sniffing</td>
+<td><code>X-Content-Type-Options: nosniff</code></td>
+<td><code>landing-bootstrap.php</code></td>
+</tr>
+<tr>
+<td>Spam de formularios</td>
+<td>Honeypot + rate limit por sesión</td>
+<td><code>contacto.php</code>, <code>landing-bootstrap.php</code></td>
+</tr>
+<tr>
+<td>Fuga de datos</td>
+<td>La API no expone ingresos mensuales</td>
+<td><code>api/landing.php</code></td>
+</tr>
+<tr>
+<td>Errores visibles</td>
+<td><code>try/catch</code> + <code>error_log</code></td>
+<td><code>contacto.php</code>, <code>landing-data.php</code></td>
+</tr>
+<tr>
+<td>Secretos en código</td>
+<td>Variables de entorno</td>
+<td><code>landing-data.php</code>, <code>conexion.php</code></td>
+</tr>
+</tbody></table>
+<hr>
+<h3>9.2 Sesión segura</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>if (session_status() === PHP_SESSION_NONE) {
+    $https = !empty($_SERVER['HTTPS']) &amp;&amp; $_SERVER['HTTPS'] !== 'off';
+
+    session_set_cookie_params([
+        'lifetime' =&gt; 0,
+        'path'     =&gt; '/',
+        'secure'   =&gt; $https,
+        'httponly' =&gt; true,
+        'samesite' =&gt; 'Lax',
+    ]);
+
+    session_start();
+}</code></pre></div>
+<p><strong>Explicación:</strong></p>
+<ul>
+<li><code>lifetime =&gt; 0</code>: la cookie dura hasta cerrar el navegador.</li>
+<li><code>httponly =&gt; true</code>: JavaScript no puede leer la cookie (reduce robo por XSS).</li>
+<li><code>samesite =&gt; 'Lax'</code>: ayuda a evitar CSRF.</li>
+<li><code>secure =&gt; $https</code>: solo se envía por HTTPS cuando el sitio usa HTTPS.</li>
+</ul>
+<hr>
+<h3>9.3 Cabeceras de seguridad</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>header('X-Content-Type-Options: nosniff');
+header('X-Frame-Options: SAMEORIGIN');
+header('Referrer-Policy: strict-origin-when-cross-origin');
+header('Permissions-Policy: geolocation=(), microphone=(), camera=()');
+
+header(
+    &quot;Content-Security-Policy: default-src 'self'; &quot; .
+    &quot;img-src 'self' data:; &quot; .
+    &quot;style-src 'self' 'unsafe-inline'; &quot; .
+    &quot;script-src 'self'; &quot; .
+    &quot;font-src 'self'; &quot; .
+    &quot;connect-src 'self'; &quot; .
+    &quot;frame-ancestors 'self'; &quot; .
+    &quot;base-uri 'self'; &quot; .
+    &quot;form-action 'self'&quot;
+);
+
+header('X-XSS-Protection: 0');</code></pre></div>
+<p><strong>Para estudiar:</strong></p>
+<ul>
+<li><strong>CSP</strong> (Content Security Policy) indica qué recursos puede cargar la página.</li>
+<li><code>default-src 'self'</code>: solo recursos del mismo dominio.</li>
+<li><code>script-src 'self'</code>: solo JavaScript propio; bloquea scripts inyectados.</li>
+<li><code>frame-ancestors 'self'</code>: evita que otro sitio meta la página en un iframe.</li>
+<li><code>X-XSS-Protection: 0</code> es intencional: los navegadores modernos ya no necesitan el filtro antiguo y puede causar problemas.</li>
+</ul>
+<hr>
+<h3>9.4 Token CSRF</h3>
+<p>Generar:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_csrf_token(): string
+{
+    if (empty($_SESSION['landing_csrf'])) {
+        $_SESSION['landing_csrf'] = bin2hex(random_bytes(32));
+    }
+    return (string)$_SESSION['landing_csrf'];
+}</code></pre></div>
+<p>Validar:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_csrf_check(?string $token): bool
+{
+    return is_string($token)
+        &amp;&amp; $token !== ''
+        &amp;&amp; !empty($_SESSION['landing_csrf'])
+        &amp;&amp; hash_equals((string)$_SESSION['landing_csrf'], $token);
+}</code></pre></div>
+<p>En el formulario:</p>
+<div class="code-card"><span class="code-lang">html</span><pre><code>&lt;input type=&quot;hidden&quot; name=&quot;csrf&quot; value=&quot;&lt;?= landing_e($csrf) ?&gt;&quot;&gt;</code></pre></div>
+<p>En el controlador:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>if (!landing_csrf_check($_POST['csrf'] ?? null)) {
+    contacto_volver('error', 'La sesión expiró. Vuelve a cargar la página e inténtalo otra vez.');
+}</code></pre></div>
+<p><strong>Por qué <code>hash_equals</code>:</strong> compara cadenas en tiempo constante y evita ataques de temporización.</p>
+<hr>
+<h3>9.5 Honeypot (trampa para bots)</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>if (trim((string)($_POST['website'] ?? '')) !== '') {
+    contacto_volver('ok', '¡Gracias! Revisaremos tu mensaje.');
+}</code></pre></div>
+<p>En el HTML hay un campo oculto llamado <code>website</code>. Un humano no lo ve ni lo completa; un bot sí. Si llega con datos, se descarta.</p>
+<hr>
+<h3>9.6 Rate limit simple</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>function landing_rate_limit(int $segundos = 30): bool
+{
+    $ahora = time();
+    $ultimo = (int)($_SESSION['landing_last_contact'] ?? 0);
+
+    if ($ultimo &gt; 0 &amp;&amp; ($ahora - $ultimo) &lt; $segundos) {
+        return false;
+    }
+
+    $_SESSION['landing_last_contact'] = $ahora;
+    return true;
+}</code></pre></div>
+<p>Uso:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>if (!landing_rate_limit(20)) {
+    contacto_volver('error', 'Acabas de enviar una solicitud. Espera unos segundos...');
+}</code></pre></div>
+<p><strong>Limitación:</strong> es por sesión. Un atacante podría borrar la cookie y volver a intentar. En producción se complementa con rate limit por IP, captcha o un servicio como Cloudflare.</p>
+<hr>
+<h3>9.7 Validación del formulario</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$nombre   = trim((string)($_POST['nombre'] ?? ''));
+$telefono = trim((string)($_POST['telefono'] ?? ''));
+$email    = trim((string)($_POST['email'] ?? ''));
+$servicio = trim((string)($_POST['servicio'] ?? ''));
+$mensaje  = trim((string)($_POST['mensaje'] ?? ''));
+
+if (mb_strlen($nombre) &lt; 2 || mb_strlen($nombre) &gt; 100) {
+    $errores[] = 'Escribe tu nombre completo.';
+}
+
+$soloTelefono = preg_replace('/[^0-9]/', '', $telefono);
+if (strlen($soloTelefono) &lt; 6 || strlen($soloTelefono) &gt; 20
+    || !preg_match('/^[0-9+\s().-]+$/', $telefono)) {
+    $errores[] = 'Revisa el número de teléfono.';
+}
+
+if ($email !== '' &amp;&amp; !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $errores[] = 'El correo electrónico no es válido.';
+}</code></pre></div>
+<p><strong>Regla de oro:</strong> validar siempre en el servidor. La validación HTML (<code>required</code>, <code>pattern</code>) mejora la experiencia, pero se puede saltar.</p>
+<hr>
+<h3>9.8 Limitaciones de seguridad actuales</h3>
+<p>Para estudiar y para una futura mejora:</p>
+<ol>
+<li>El rate limit es solo por sesión, no por IP.</li>
+<li>El token CSRF no se regenera después de cada envío.</li>
+<li>No hay autenticación para un panel administrativo.</li>
+<li>En XAMPP se usa <code>root</code> sin contraseña; en producción debe ser un usuario dedicado.</li>
+<li>No hay HTTPS local; en producción es obligatorio.</li>
+<li>La CSP permite estilos inline (<code>'unsafe-inline'</code>), se podría endurecer.</li>
+<li>El formulario guarda en la base de datos, pero no envía correo automático.</li>
+<li>No hay backups automáticos ni monitoreo.</li>
+<li>No hay protección contra fuerza bruta a gran escala.</li>
+<li>No hay registro de auditoría de accesos.</li>
+</ol>
+<h2 id="s10">10. Contenedores</h2>
+<h3>10.1 ¿Se usaron contenedores?</h3>
+<p><strong>No.</strong> El proyecto corre directamente en <strong>XAMPP</strong> (Apache + PHP + MySQL en Windows). No hay <code>Dockerfile</code> ni <code>docker-compose.yml</code> en el proyecto.</p>
+<h3>10.2 ¿Por qué no?</h3>
+<p>Porque XAMPP ya cumple el objetivo para el entorno local. Meter Docker sin necesidad agregaría complejidad para el usuario final.</p>
+<h3>10.3 Ejemplo didáctico (NO usado en el proyecto)</h3>
+<blockquote><p>Esto es solo para estudiar cómo se haría. No forma parte de la entrega actual.</p></blockquote>
+<p><code>Dockerfile</code>:</p>
+<div class="code-card"><span class="code-lang">dockerfile</span><pre><code>FROM php:8.2-apache
+
+RUN docker-php-ext-install mysqli
+
+COPY . /var/www/html/
+
+EXPOSE 80</code></pre></div>
+<p><code>docker-compose.yml</code>:</p>
+<div class="code-card"><span class="code-lang">yaml</span><pre><code>services:
+  web:
+    build: .
+    ports:
+      - &quot;8080:80&quot;
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: lubri_app
+      DB_PASS: una_clave_segura
+      DB_NAME: tarjeta_control
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: tarjeta_control
+      MYSQL_USER: lubri_app
+      MYSQL_PASSWORD: una_clave_segura
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./sql:/docker-entrypoint-initdb.d
+
+volumes:
+  db_data:</code></pre></div>
+<p><strong>Qué haría:</strong></p>
+<ul>
+<li><code>web</code>: contenedor con PHP + Apache.</li>
+<li><code>db</code>: contenedor con MySQL.</li>
+<li><code>DB_HOST=db</code>: la app se conecta al servicio <code>db</code> por la red interna de Docker.</li>
+<li><code>./sql:/docker-entrypoint-initdb.d</code>: MySQL ejecuta los <code>.sql</code> la primera vez que se crea el volumen.</li>
+<li><code>volumes: db_data</code>: conserva los datos aunque se reinicie el contenedor.</li>
+</ul>
+<p><strong>Para estudiar:</strong> contenedor = paquete aislado con su propio sistema de archivos y procesos; imagen = plantilla; volumen = almacenamiento persistente.</p>
+<h2 id="s11">11. Frontend: HTML, CSS y JavaScript</h2>
+<h3>11.1 CSS con variables</h3>
+<div class="code-card"><span class="code-lang">css</span><pre><code>:root{
+  --navy-950:#050f19;
+  --navy-900:#08131f;
+  --gold:#f2c521;
+  --paper:#f4f8fb;
+  --ink:#16232e;
+  --container:1180px;
+  --header-h:78px;
+}</code></pre></div>
+<p><strong>Ventaja:</strong> si cambias un color, se actualiza en toda la página.</p>
+<h3>11.2 Diseño responsive</h3>
+<p>El CSS usa <code>clamp()</code>, <code>grid</code>, <code>flexbox</code> y media queries:</p>
+<div class="code-card"><span class="code-lang">css</span><pre><code>.hero h1{
+  font-size:clamp(2.55rem,5.3vw,4.5rem);
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+}
+
+@media (max-width:960px){
+  .services-grid{grid-template-columns:1fr}
+}</code></pre></div>
+<ul>
+<li><code>clamp(min, ideal, max)</code>: tamaño fluido.</li>
+<li><code>grid</code>: columnas.</li>
+<li><code>media query</code>: adapta el diseño a móviles/tablets.</li>
+</ul>
+<h3>11.3 Menú móvil</h3>
+<div class="code-card"><span class="code-lang">js</span><pre><code>navToggle.addEventListener('click', () =&gt; {
+  const open = navMenu.classList.toggle('is-open');
+  navToggle.setAttribute('aria-expanded', String(open));
+  navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+});</code></pre></div>
+<p><strong>Accesibilidad:</strong> <code>aria-expanded</code> y <code>aria-label</code> informan a los lectores de pantalla.</p>
+<h3>11.4 Animaciones al hacer scroll</h3>
+<div class="code-card"><span class="code-lang">js</span><pre><code>const revealObserver = new IntersectionObserver((entries) =&gt; {
+  entries.forEach((entry) =&gt; {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });</code></pre></div>
+<p><strong>Concepto:</strong> <code>IntersectionObserver</code> detecta cuándo un elemento entra en pantalla sin usar eventos de scroll costosos.</p>
+<h3>11.5 Filtro de aceites</h3>
+<div class="code-card"><span class="code-lang">js</span><pre><code>button.addEventListener('click', () =&gt; {
+  const filter = button.dataset.filter || 'Todos';
+
+  productCards.forEach((card) =&gt; {
+    const show = filter === 'Todos' || card.dataset.tipo === filter;
+    card.classList.toggle('is-hidden', !show);
+  });
+});</code></pre></div>
+<p><strong>Concepto:</strong> el atributo <code>data-tipo</code> guarda el tipo de producto; el filtro oculta o muestra tarjetas.</p>
+<h3>11.6 Contadores animados</h3>
+<div class="code-card"><span class="code-lang">js</span><pre><code>const tick = (now) =&gt; {
+  const progress = Math.min((now - start) / duration, 1);
+  const eased = 1 - Math.pow(1 - progress, 3);
+  element.textContent = String(Math.round(target * eased));
+  if (progress &lt; 1) requestAnimationFrame(tick);
+};</code></pre></div>
+<p><strong>Concepto:</strong> <code>requestAnimationFrame</code> sincroniza la animación con el navegador.</p>
+<h2 id="s12">12. Flujo del formulario de contacto (paso a paso)</h2>
+<ol>
+<li>El usuario llena el formulario en <code>index.php</code>.</li>
+<li>Se envía por <code>POST</code> a <code>contacto.php</code>.</li>
+<li><code>contacto.php</code> carga <code>landing-bootstrap.php</code>.</li>
+<li>Se verifica el método: si no es <code>POST</code>, redirige.</li>
+<li>Se valida el token CSRF con <code>hash_equals</code>.</li>
+<li>Se revisa el honeypot <code>website</code>.</li>
+<li>Se aplica el rate limit por sesión.</li>
+<li>Se limpian y validan los campos.</li>
+<li>Si hay errores, se guarda un mensaje flash y se redirige a <code>index.php#contacto</code>.</li>
+<li>Si todo está bien, se conecta a MySQL.</li>
+<li>Se ejecuta un <code>INSERT</code> preparado en <code>mensajes_contacto</code>.</li>
+<li>Se guarda un mensaje de éxito y se redirige con código <code>303</code>.</li>
+<li><code>index.php</code> lee el flash con <code>landing_take_flash()</code> y lo muestra una sola vez.</li>
+</ol>
+<h3>Código clave del INSERT</h3>
+<div class="code-card"><span class="code-lang">php</span><pre><code>$stmt = $conn-&gt;prepare(
+    'INSERT INTO mensajes_contacto
+        (nombre, telefono, email, servicio, mensaje, ip)
+     VALUES (?, ?, ?, ?, ?, ?)'
+);
+
+$stmt-&gt;bind_param(
+    'ssssss',
+    $nombre,
+    $telefono,
+    $emailParam,
+    $servicio,
+    $mensaje,
+    $ipParam
+);
+
+$stmt-&gt;execute();</code></pre></div>
+<h2 id="s13">13. Cómo ejecutar el proyecto desde cero</h2>
+<h3>Paso 1: iniciar servicios</h3>
+<p>Abrir XAMPP y iniciar <strong>Apache</strong> y <strong>MySQL</strong>.</p>
+<h3>Paso 2: crear/importar la base de datos</h3>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>&amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 -e &quot;CREATE DATABASE IF NOT EXISTS tarjeta_control CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;&quot;</code></pre></div>
+<p>Importar el esquema base y las tablas de la landing:</p>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>Get-Content &quot;C:\xampp\htdocs\Mi_proyecto\sql\01-esquema-base.sql&quot; -Raw |
+  &amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 tarjeta_control
+
+Get-Content &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\sql\landing.sql&quot; -Raw |
+  &amp; &quot;C:\xampp\mysql\bin\mysql.exe&quot; -u root --default-character-set=utf8mb4 tarjeta_control</code></pre></div>
+<h3>Paso 3: revisar configuración</h3>
+<p>Editar <code>pajinaWEB/landing-config.php</code>:</p>
+<div class="code-card"><span class="code-lang">php</span><pre><code>'marca'    =&gt; 'Lubricantes Sapahaqueño',
+'telefono' =&gt; '+591 699 87118',
+'whatsapp' =&gt; '59169987118',
+'email'    =&gt; 'contacto@lubricantesapahaqueno.bo',</code></pre></div>
+<h3>Paso 4: abrir la página</h3>
+<div class="code-card"><pre><code>http://localhost/Mi_proyecto/pajinaWEB/</code></pre></div>
+<h3>Paso 5: probar la API</h3>
+<div class="code-card"><pre><code>http://localhost/Mi_proyecto/pajinaWEB/api/landing.php?recurso=todo</code></pre></div>
+<h3>Paso 6: probar el formulario</h3>
+<p>Enviar una solicitud y verificar en MySQL:</p>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>SELECT * FROM mensajes_contacto ORDER BY id DESC LIMIT 5;</code></pre></div>
+<h2 id="s14">14. Preguntas de autoevaluación</h2>
+<ol>
+<li><strong>¿Qué diferencia hay entre <code>require</code> y <code>include</code>?</strong><ul>
+<li><code>require</code> detiene el script si falla; <code>include</code> solo muestra una advertencia y sigue.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Para qué sirve <code>declare(strict_types=1)</code>?</strong><ul>
+<li>Para que PHP exija tipos estrictos en funciones y parámetros.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es una consulta preparada?</strong><ul>
+<li>Una consulta con marcadores <code>?</code> donde los valores se envían por separado. Evita inyección SQL.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Por qué se usa <code>htmlspecialchars</code>?</strong><ul>
+<li>Para convertir caracteres especiales en entidades y evitar XSS.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es CSRF?</strong><ul>
+<li>Un ataque donde otro sitio envía un formulario en nombre del usuario. Se mitiga con un token.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué hace <code>hash_equals</code>?</strong><ul>
+<li>Compara dos cadenas en tiempo constante, evitando ataques de temporización.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué diferencia hay entre <code>GET</code> y <code>POST</code>?</strong><ul>
+<li><code>GET</code> pide datos y los pone en la URL; <code>POST</code> envía datos en el cuerpo, ideal para formularios.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es una API REST?</strong><ul>
+<li>Una interfaz que expone recursos por HTTP y devuelve datos, normalmente JSON.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué significa <code>utf8mb4</code>?</strong><ul>
+<li>Un conjunto de caracteres que soporta tildes, ñ, emojis y casi cualquier idioma.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Por qué se usa <code>DECIMAL</code> para precios?</strong><ul>
+<li>Porque evita errores de redondeo que sí puede tener <code>FLOAT</code>.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es un contenedor?</strong><ul>
+<li>Un paquete aislado con una aplicación y sus dependencias. Se crea desde una imagen.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Se usó Docker en este proyecto?</strong><ul>
+<li>No. El proyecto corre en XAMPP. Hay un ejemplo didáctico en la guía.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Se desplegó en la nube?</strong><ul>
+<li>No. Solo se preparó la conexión con variables de entorno.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es una variable de entorno?</strong><ul>
+<li>Un valor de configuración externo al código, útil para secretos y despliegues.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué cabecera evita que otro sitio meta tu página en un iframe?</strong><ul>
+<li><code>X-Frame-Options: SAMEORIGIN</code> y también CSP <code>frame-ancestors</code>.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué hace <code>SameSite=Lax</code> en una cookie?</strong><ul>
+<li>Limita el envío de la cookie en peticiones cruzadas, reduciendo CSRF.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es el honeypot?</strong><ul>
+<li>Un campo oculto que los bots completan y los humanos no.</li>
+</ul></li>
+</ol>
+<ol>
+<li><strong>¿Qué es un rate limit?</strong><ul>
+<li>Un límite de peticiones por tiempo para evitar spam o abuso.</li>
+</ul></li>
+</ol>
+<h2 id="s15">15. Checklist de seguridad para producción</h2>
+<ul>
+<li>☐ Usar HTTPS obligatorio.</li>
+<li>☐ Crear un usuario de MySQL dedicado, sin <code>root</code>.</li>
+<li>☐ Guardar contraseñas en variables de entorno, no en el código.</li>
+<li>☐ Configurar <code>display_errors = Off</code> y <code>log_errors = On</code>.</li>
+<li>☐ Usar backups automáticos de la base de datos.</li>
+<li>☐ Mantener PHP, MySQL y Apache actualizados.</li>
+<li>☐ Configurar firewall y cerrar puertos innecesarios.</li>
+<li>☐ Añadir rate limit por IP y captcha si hay spam.</li>
+<li>☐ Revisar la CSP y quitar <code>'unsafe-inline'</code> si sea posible.</li>
+<li>☐ Monitorear errores y accesos.</li>
+<li>☐ No exponer la API con datos sensibles.</li>
+<li>☐ Validar y escapar siempre en el servidor.</li>
+</ul>
+<h2 id="s16">16. Glosario</h2>
+<table>
+<thead><tr>
+<th>Término</th>
+<th>Significado</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>PHP</strong></td>
+<td>Lenguaje de programación del lado del servidor.</td>
+</tr>
+<tr>
+<td><strong>MySQL</strong></td>
+<td>Sistema gestor de bases de datos relacional.</td>
+</tr>
+<tr>
+<td><strong>Apache</strong></td>
+<td>Servidor web que entrega páginas y archivos.</td>
+</tr>
+<tr>
+<td><strong>XAMPP</strong></td>
+<td>Paquete que incluye Apache, MySQL, PHP y otras herramientas.</td>
+</tr>
+<tr>
+<td><strong>API</strong></td>
+<td>Interfaz de programación que permite comunicar sistemas.</td>
+</tr>
+<tr>
+<td><strong>JSON</strong></td>
+<td>Formato de texto para intercambiar datos.</td>
+</tr>
+<tr>
+<td><strong>HTTP</strong></td>
+<td>Protocolo de comunicación de la web.</td>
+</tr>
+<tr>
+<td><strong>GET</strong></td>
+<td>Método HTTP para pedir datos.</td>
+</tr>
+<tr>
+<td><strong>POST</strong></td>
+<td>Método HTTP para enviar datos.</td>
+</tr>
+<tr>
+<td><strong>CSRF</strong></td>
+<td>Falsificación de petición en sitios cruzados.</td>
+</tr>
+<tr>
+<td><strong>XSS</strong></td>
+<td>Inyección de scripts maliciosos en páginas.</td>
+</tr>
+<tr>
+<td><strong>SQL Injection</strong></td>
+<td>Inyección de código SQL malicioso.</td>
+</tr>
+<tr>
+<td><strong>Prepared Statement</strong></td>
+<td>Consulta SQL parametrizada y segura.</td>
+</tr>
+<tr>
+<td><strong>CSP</strong></td>
+<td>Content Security Policy; reglas de carga de recursos.</td>
+</tr>
+<tr>
+<td><strong>Cookie HttpOnly</strong></td>
+<td>Cookie que JavaScript no puede leer.</td>
+</tr>
+<tr>
+<td><strong>SameSite</strong></td>
+<td>Restricción de envío de cookies entre sitios.</td>
+</tr>
+<tr>
+<td><strong>Variable de entorno</strong></td>
+<td>Configuración externa al código.</td>
+</tr>
+<tr>
+<td><strong>Cloud</strong></td>
+<td>Servicios de servidores y bases de datos en Internet.</td>
+</tr>
+<tr>
+<td><strong>Contenedor</strong></td>
+<td>Entorno aislado para ejecutar una aplicación.</td>
+</tr>
+<tr>
+<td><strong>Docker</strong></td>
+<td>Herramienta para crear y ejecutar contenedores.</td>
+</tr>
+<tr>
+<td><strong>Docker Compose</strong></td>
+<td>Herramienta para definir varios contenedores.</td>
+</tr>
+<tr>
+<td><strong>InnoDB</strong></td>
+<td>Motor de MySQL con transacciones.</td>
+</tr>
+<tr>
+<td><strong>utf8mb4</strong></td>
+<td>Codificación de caracteres completa.</td>
+</tr>
+<tr>
+<td><strong>Fallback</strong></td>
+<td>Alternativa cuando algo falla.</td>
+</tr>
+<tr>
+<td><strong>Rate limit</strong></td>
+<td>Límite de peticiones por tiempo.</td>
+</tr>
+<tr>
+<td><strong>Honeypot</strong></td>
+<td>Campo trampa para detectar bots.</td>
+</tr>
+</tbody></table>
+<h2 id="s17">17. Resumen para una exposición</h2>
+<blockquote><p>“Este proyecto es una landing page para <strong>Lubricantes Sapahaqueño</strong>, desarrollada con <strong>PHP 8</strong>, <strong>MySQL</strong> y <strong>Apache</strong> en XAMPP. Usa una arquitectura por capas: configuración, bootstrap de seguridad, capa de datos, vista y controlador. La página muestra servicios, aceites, filtros, tipos de vehículos, testimonios y un formulario de contacto. Los datos de productos y estadísticas vienen de MySQL, con un catálogo de respaldo si la base no está disponible. También expone una <strong>API JSON</strong> de solo lectura. En seguridad se aplican <strong>consultas preparadas</strong>, <strong>escape de salida con <code>htmlspecialchars</code></strong>, <strong>token CSRF</strong>, <strong>cookies HttpOnly/SameSite</strong>, <strong>cabeceras CSP</strong>, <strong>honeypot</strong> y <strong>rate limit</strong>. No se desplegó en la nube ni se usaron contenedores; sin embargo, la conexión ya acepta <strong>variables de entorno</strong> para facilitar un futuro despliegue. La base de datos usa <strong>InnoDB</strong>, <strong>utf8mb4</strong> e índices para optimizar las consultas.”</p></blockquote>
+<h2 id="s18">18. Comandos útiles de verificación</h2>
+<h3>Verificar sintaxis PHP</h3>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>&amp; &quot;C:\xampp\php\php.exe&quot; -l &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\index.php&quot;
+&amp; &quot;C:\xampp\php\php.exe&quot; -l &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\contacto.php&quot;
+&amp; &quot;C:\xampp\php\php.exe&quot; -l &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\landing-data.php&quot;
+&amp; &quot;C:\xampp\php\php.exe&quot; -l &quot;C:\xampp\htdocs\Mi_proyecto\pajinaWEB\api\landing.php&quot;</code></pre></div>
+<h3>Probar la página</h3>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>Invoke-WebRequest &quot;http://localhost/Mi_proyecto/pajinaWEB/&quot; -UseBasicParsing</code></pre></div>
+<h3>Probar la API</h3>
+<div class="code-card"><span class="code-lang">powershell</span><pre><code>Invoke-RestMethod &quot;http://localhost/Mi_proyecto/pajinaWEB/api/landing.php?recurso=stats&quot;
+Invoke-RestMethod &quot;http://localhost/Mi_proyecto/pajinaWEB/api/landing.php?recurso=productos&quot;</code></pre></div>
+<h3>Ver mensajes guardados</h3>
+<div class="code-card"><span class="code-lang">sql</span><pre><code>SELECT id, nombre, telefono, servicio, mensaje, creado_en
+FROM mensajes_contacto
+ORDER BY id DESC
+LIMIT 10;</code></pre></div>
+<h2 id="s19">19. Conclusión</h2>
+<ul>
+<li><strong>PHP:</strong> sí, es el lenguaje principal del servidor.</li>
+<li><strong>MySQL:</strong> sí, guarda productos, mensajes y datos del sistema.</li>
+<li><strong>API:</strong> sí, <code>api/landing.php</code> devuelve JSON.</li>
+<li><strong>Servidor:</strong> sí, Apache con XAMPP en local.</li>
+<li><strong>Cloud:</strong> no desplegado; solo preparado con variables de entorno.</li>
+<li><strong>Seguridad:</strong> sí, con varias capas implementadas.</li>
+<li><strong>Contenedores:</strong> no usados; solo ejemplo didáctico.</li>
+</ul>
+<p>Si tienes que estudiar, empieza por este orden:</p>
+<ol>
+<li><code>landing-config.php</code> → entiende la configuración.</li>
+<li><code>landing-bootstrap.php</code> → entiende sesión, headers y CSRF.</li>
+<li><code>landing-data.php</code> → entiende conexión y consultas.</li>
+<li><code>index.php</code> → entiende cómo se mezcla PHP con HTML.</li>
+<li><code>contacto.php</code> → entiende validación y <code>INSERT</code> preparado.</li>
+<li><code>api/landing.php</code> → entiende JSON y códigos HTTP.</li>
+<li><code>sql/landing.sql</code> → entiende tablas, tipos e índices.</li>
+</ol>
+<p>¡Éxitos con el estudio!</p>
+</main>
+
+</body>
+</html>

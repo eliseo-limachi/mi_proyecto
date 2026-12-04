@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Galón de aceite de 4 litros">
+  <defs>
+    <linearGradient id="b2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071f36"/>
+      <stop offset=".45" stop-color="#17609a"/>
+      <stop offset="1" stop-color="#0a2e4d"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe98f"/>
+      <stop offset=".5" stop-color="#f2c521"/>
+      <stop offset="1" stop-color="#d99b00"/>
+    </linearGradient>
+    <linearGradient id="l2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f2fa"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="352" rx="126" ry="18" fill="#061321" opacity=".28"/>
+  <path d="M120 120q0-12 13-12h104q14 0 14 13v28h-131Z" fill="url(#b2)"/>
+  <rect x="138" y="86" width="54" height="28" rx="8" fill="url(#g2)"/>
+  <rect x="143" y="92" width="44" height="5" rx="2.5" fill="#fff" opacity=".3"/>
+  <rect x="152" y="110" width="26" height="16" fill="#0b3454"/>
+  <path d="M107 136q0-12 13-12h160q13 0 20 11l9 15q5 8 5 19v139q0 25-25 25H126q-25 0-25-25V168q0-8 6-14Z" fill="url(#b2)"/>
+  <path d="M118 142q0-7 8-7h18v228q-26 0-26-24Z" fill="#ffffff" opacity=".10"/>
+  <path d="M266 130q10 0 16 9l8 13q4 7 4 15v18h-44v-48q0-7 7-7Z" fill="#0b3454"/>
+  <rect x="258" y="190" width="26" height="58" rx="13" fill="#071f36" opacity=".55"/>
+  <rect x="155" y="170" width="112" height="126" rx="12" fill="url(#l2)"/>
+  <rect x="155" y="170" width="112" height="10" rx="5" fill="url(#g2)"/>
+  <text x="211" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#0d3f6e">4L</text>
+  <text x="211" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5a6b78">SEMISINTÉTICO</text>
+  <rect x="188" y="260" width="46" height="4" rx="2" fill="url(#g2)"/>
+  <text x="211" y="283" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#b0201a">10W-40</text>
+  <path d="M138 150v196" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".10"/>
+  <circle cx="211" cy="322" r="9" fill="#0a2e4d"/>
+  <path d="M211 316c4 5 6 7 6 10a6 6 0 1 1-12 0c0-3 2-5 6-10Z" fill="#f2c521"/>
+</svg>

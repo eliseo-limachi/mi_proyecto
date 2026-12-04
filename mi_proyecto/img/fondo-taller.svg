@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <pattern id="cuadricula" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#4d6a86" stroke-width="1" opacity=".22"/>
+    </pattern>
+    <pattern id="diagonal" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="26" stroke="#f2c521" stroke-width="2" opacity=".05"/>
+    </pattern>
+    <pattern id="puntos" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="60" cy="0" r="2" fill="#8fd0ff" opacity=".18"/>
+      <circle cx="0" cy="60" r="2" fill="#8fd0ff" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="none"/>
+  <rect width="240" height="240" fill="url(#cuadricula)"/>
+  <rect width="240" height="240" fill="url(#diagonal)"/>
+  <rect width="240" height="240" fill="url(#puntos)"/>
+</svg>
